@@ -26,6 +26,10 @@ instead of being force-injected.
 Upstream `diagnosing-superpowers` was left out: no vendored skill references
 it.
 
+The vendored files refer to other skills by the plugin name
+`superpowers:<name>`. Here each skill loads as the project skill `<name>`.
+For example, `superpowers:test-driven-development` is `test-driven-development`.
+
 ## Vendored skills (14)
 
 - `brainstorming`
