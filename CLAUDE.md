@@ -25,6 +25,8 @@ Lint notes:
 
 Before editing Go code, invoke the `use-modern-go` skill shipped in `.claude/skills/` and apply its guidance for the go.mod Go version.
 
+When `test-driven-development` and `test-design` disagree, `test-design` wins on test doubles and on tests written after the code.
+
 ## Architecture
 
 Everything lives in five files of `package dingo`:

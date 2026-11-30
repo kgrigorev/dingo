@@ -13,7 +13,7 @@ skill does.
 ## Source
 
 - Repository: https://github.com/obra/superpowers
-- Commit: `b36e0829c6d0140e93cfef2ca599b1b07d4a7797` (tag `v6.3.0`)
+- Commit: `22f0b463e7a5e579904dd6211a520321035526f7` (tag `v7.0.2`)
 - License: MIT (full text below)
 
 Only the contents of the upstream `skills/` directory were copied. The
@@ -23,7 +23,10 @@ auto-injects the `using-superpowers` skill as context on every session start
 was not brought over, so `using-superpowers` here loads like any other skill
 instead of being force-injected.
 
-## Vendored skills (15)
+Upstream `diagnosing-superpowers` was left out: no vendored skill references
+it.
+
+## Vendored skills (14)
 
 - `brainstorming`
 - `dispatching-parallel-agents`
