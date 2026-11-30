@@ -25,7 +25,7 @@ Lint notes:
 
 Before editing Go code, invoke the `use-modern-go` skill shipped in `.claude/skills/` and apply its guidance for the go.mod Go version.
 
-When `test-driven-development` and `test-design` disagree, `test-design` wins on test doubles and on tests written after the code.
+When `test-driven-development` and `test-design` disagree, `test-design` wins on test doubles and on tests written after the code. `.claude/skills/test-design` is a copy of `skills/test-design` from https://github.com/kgrigorev/skills.
 
 ## Architecture
 
