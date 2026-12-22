@@ -13,7 +13,7 @@ skill does.
 ## Source
 
 - Repository: https://github.com/obra/superpowers
-- Commit: `22f0b463e7a5e579904dd6211a520321035526f7` (tag `v7.0.2`)
+- Commit: `522986dabe61efd8bee711a6ffe30df679cf6195` (tag `v7.1.0`)
 - License: MIT (full text below)
 
 Only the contents of the upstream `skills/` directory were copied. The
